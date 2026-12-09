@@ -1,0 +1,23 @@
+.ra-card { transition: border-color 0.2s ease; border-top: 3px solid transparent; }
+.ra-card:hover { border-top-color: var(--wp--preset--color--latao); }
+.ra-icone img { width: 44px; height: 44px; }
+.ra-faq details { border-bottom: 1px solid var(--wp--preset--color--borda); padding: 1.1rem 0; }
+.ra-faq summary { cursor: pointer; font-weight: 700; font-size: 1.06rem; }
+.ra-faq details p { margin-top: 0.6rem; }
+.ra-numero { font-family: var(--wp--preset--font-family--serifa); font-size: 2.4rem; line-height: 1; color: var(--wp--preset--color--latao); }
+.ra-iniciais { display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 50%; background: var(--wp--preset--color--ardosia); font-family: var(--wp--preset--font-family--serifa); }
+.wp-block-button.is-style-outline > .wp-block-button__link { background: transparent; color: var(--wp--preset--color--ardosia); border: 2px solid currentColor; }
+.wp-block-button.is-style-outline > .wp-block-button__link:hover { color: var(--wp--preset--color--latao); }
+.has-ardosia-background-color .wp-block-button.is-style-outline > .wp-block-button__link { color: var(--wp--preset--color--branco); }
+header.wp-block-template-part { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid var(--wp--preset--color--borda); }
+.admin-bar header.wp-block-template-part { top: 32px; }
+html { scroll-behavior: smooth; }
+:where(section[id]) { scroll-margin-top: 80px; }
+.ra-linha { width: 56px; height: 3px; background: var(--wp--preset--color--latao); border: 0; margin-left: 0 !important; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .ra-card { transition: none; } }
+
+/* Seções de largura total coladas umas nas outras */
+.wp-site-blocks > * + *,
+main.wp-block-group > * + * {
+	margin-block-start: 0;
+}
